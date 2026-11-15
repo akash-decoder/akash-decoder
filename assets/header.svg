@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Al Alif Akash — Python and AI Quality Evaluation</title><desc id="desc">Code review, evaluation, and reproducible testing.</desc>
+<rect width="1200" height="300" rx="20" fill="#0d1117"/>
+<path d="M0 275H1200M870 0V300M1000 0V300M1130 0V300" stroke="#212b3b"/>
+<circle cx="1030" cy="145" r="82" fill="none" stroke="#314963" stroke-width="2"/>
+<circle cx="1030" cy="145" r="56" fill="none" stroke="#61b9a8" stroke-width="2"/>
+<path d="m1000 145 20 20 40-45" fill="none" stroke="#80e0c5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="69" font-family="monospace" font-size="16" fill="#80e0c5" letter-spacing="3">BUILD · EVALUATE · IMPROVE</text>
+<text x="60" y="144" font-family="sans-serif" font-weight="700" font-size="57" fill="#f0f6fc">Al Alif Akash</text>
+<text x="64" y="193" font-family="sans-serif" font-size="25" fill="#c1cddd">Python &amp; AI Quality Evaluation</text>
+<text x="64" y="237" font-family="monospace" font-size="17" fill="#8b9bb0">Code review / Model evaluation / Reproducible tests</text>
+</svg>
