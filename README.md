@@ -1,16 +1,58 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/header.svg" alt="Al Alif Akash — Python and AI Quality Evaluation" width="100%" />
+</p>
 
-<!--
-**akash-decoder/akash-decoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/akash-decoder/llm-eval-harness">Explore my evaluation project</a> ·
+  <a href="https://www.linkedin.com/in/alalif-akash-ai-saas-founder/">Connect on LinkedIn</a>
+</p>
 
-Here are some ideas to get you started:
+I'm **Al Alif Akash**, an AI training and quality evaluation contributor based in Malaysia, pursuing a **Bachelor of Computer Science (Honours) in Artificial Intelligence** at Lincoln University College.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I evaluate AI responses for accuracy, relevance, factual consistency, and instruction adherence, and turn findings into clear, guideline-based feedback. I'm developing my Python engineering skills with a focus on debugging, code review, and reliable evaluation workflows.
+
+### Featured project
+
+#### [llm-eval-harness](https://github.com/akash-decoder/llm-eval-harness)
+
+A Python package and CLI for checking how reliably LLM judges grade model outputs.
+
+| Evaluation question | What the project measures |
+| --- | --- |
+| Does the judge agree with reference labels? | Agreement, mean absolute error, bias, and quadratic-weighted kappa |
+| Are repeated scores consistent? | Score variation across repeated runs |
+| Do irrelevant name changes affect results? | Counterfactual name swaps against an unchanged-input noise floor |
+| Did a prompt change reduce quality? | Paired comparisons with bootstrap confidence intervals |
+
+**Inside:** validated schemas, strict JSON parsing, retries, provider adapters, Markdown reports, CLI commands, and an offline demo. **Verification:** 63 tests passed locally; Ruff checks, formatting, and strict mypy passed.
+
+The demo uses synthetic cases and a heuristic judge. Its results illustrate the checks; they do not establish the quality or fairness of a real model.
+
+### Experience & focus
+
+- **AI Training Expert, micro1 · September 2026–present:** evaluate AI-generated responses against project guidelines and document concise feedback.
+- **Review practice:** accuracy and relevance checks, instruction compliance, fact-checking, issue identification, and structured feedback.
+- **Current technical study:** Python debugging, NumPy/Pandas, input validation, classification and regression metrics, unit testing, and asynchronous/threaded processing.
+- **Exploring:** JAX/JIT and XLA fundamentals, including the difference between compilation time and execution time.
+
+### Learning roadmap
+
+| Planned project | Learning goal |
+| --- | --- |
+| Python ML Metrics Validator | Shape validation, NaN handling, and regression tests |
+| Threaded DataFrame Processor | Queue workers, graceful shutdown, and safe feature normalization |
+| JAX Benchmarking Study | NumPy/JAX comparisons, JIT warm-up, and synchronized timing |
+
+These are planned learning projects. They will be linked here as implementations become available.
+
+### Education & certifications
+
+- **Lincoln University College:** Bachelor of Computer Science (Honours), Artificial Intelligence — in progress.
+- **HP LIFE / HP Foundation:** Critical Thinking in the AI Era; Business Analysis Foundations; What Is Generative AI?; Introduction to Claude Cowork.
+- **Languages:** Bengali and English.
+
+### Let's connect
+
+I'm interested in Python, AI evaluation, and code review opportunities where clear reasoning and reproducible checks matter.
+
+[LinkedIn →](https://www.linkedin.com/in/alalif-akash-ai-saas-founder/)
