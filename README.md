@@ -11,7 +11,7 @@ I'm **Al Alif Akash**, an AI training and quality evaluation contributor based i
 
 I evaluate AI responses for accuracy, relevance, factual consistency, and instruction adherence, and turn findings into clear, guideline-based feedback. I'm developing my Python engineering skills with a focus on debugging, code review, and reliable evaluation workflows.
 
-### Featured project
+### Featured projects
 
 #### [llm-eval-harness](https://github.com/akash-decoder/llm-eval-harness)
 
@@ -28,6 +28,14 @@ A Python package and CLI for checking how reliably LLM judges grade model output
 
 The demo uses synthetic cases and a heuristic judge. Its results illustrate the checks; they do not establish the quality or fairness of a real model.
 
+#### [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator)
+
+A Python demo of how a missing prediction can produce a false 100% accuracy score. The validator checks inputs before scoring, and the tests compare valid results with scikit-learn. [Reproduce the review](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review).
+
+#### [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp)
+
+A local Python and SQLite prototype for processing website enquiries. Its sample workflow shows filtering, record creation, and how matching retries can reuse the original run rather than create duplicate records.
+
 ### Experience & focus
 
 - **AI Training Expert, micro1 · September 2026–present:** evaluate AI-generated responses against project guidelines and document concise feedback.
@@ -39,11 +47,10 @@ The demo uses synthetic cases and a heuristic judge. Its results illustrate the 
 
 | Planned project | Learning goal |
 | --- | --- |
-| Python ML Metrics Validator | Shape validation, NaN handling, and regression tests |
 | Threaded DataFrame Processor | Queue workers, graceful shutdown, and safe feature normalization |
 | JAX Benchmarking Study | NumPy/JAX comparisons, JIT warm-up, and synchronized timing |
 
-These are planned learning projects. They will be linked here as implementations become available.
+These two projects are still planned.
 
 ### Education & certifications
 
@@ -53,6 +60,6 @@ These are planned learning projects. They will be linked here as implementations
 
 ### Let's connect
 
-I'm interested in Python, AI evaluation, and code review opportunities where clear reasoning and reproducible checks matter.
+I share practical examples of Python, AI evaluation, and reliable workflows. If you’re working on one of these problems, I’d be glad to compare notes.
 
 [LinkedIn →](https://www.linkedin.com/in/alalif-akash-ai-saas-founder/)
