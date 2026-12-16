@@ -1,80 +1,30 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Al Alif Akash — Python and AI Quality Evaluation" width="100%" />
-</p>
+# Al Alif Akash
 
-<p align="center">
-  <a href="https://github.com/akash-decoder/navo-studio">Navo Studio</a> ·
-  <a href="https://github.com/akash-decoder/llm-eval-harness">LLM Eval Harness</a> ·
-  <a href="https://www.linkedin.com/in/alalif-akash-ai-saas-founder/">Connect on LinkedIn</a>
-</p>
+I build workflow tools and ML systems with **Python and TypeScript**, with a focus on testing, reproducibility, and reliability. I’m based in Malaysia and work in AI training and quality evaluation.
 
-I'm **Al Alif Akash**, an AI training and quality evaluation contributor based in Malaysia, pursuing a **Bachelor of Computer Science (Honours) in Artificial Intelligence** at Lincoln University College.
+## Start here
 
-I evaluate AI responses for accuracy, relevance, factual consistency, and instruction adherence, and turn findings into clear, guideline-based feedback. I'm developing my Python engineering skills with a focus on debugging, code review, and reliable evaluation workflows.
+| Project | What to try | Evidence |
+| --- | --- | --- |
+| [FlowForge](https://github.com/akash-decoder/flowforge) · [Live demo](https://flowforge-demo-theta.vercel.app/) | Run a branching workflow, inspect its trace, and compare draft and published versions. | A failed run discards staged records. The public demo runs in the browser. |
+| [ModelForge](https://github.com/akash-decoder/modelforge) · [Live demo](https://modelforge-blush.vercel.app/) | Replay one of the five misclassified digits. See how the model was selected before the holdout was evaluated. | Browser predictions matched scikit-learn on all 360 held-out samples, including the errors. |
+| [DataFlow](https://github.com/akash-decoder/dataflow) · [Live replay](https://dataflow-portfolio-mu.vercel.app/) | Pause and resume a recorded CSV batch. | In an 80,000-row synthetic run, five chunks were reused and the final bytes matched fresh serial and parallel runs. |
 
-### Featured projects
+## More projects
 
-#### [Navo Studio](https://github.com/akash-decoder/navo-studio)
+- [Navo Studio](https://github.com/akash-decoder/navo-studio): Offline document editor and SDK for `.navo` and Markdown. [Try the editor](https://github.com/akash-decoder/navo-studio/releases/tag/v0.6.0) or [inspect a file with linked sections](https://github.com/akash-decoder/navo-studio/blob/v0.6.0/metrics.navo).
+- [LLM Eval Harness](https://github.com/akash-decoder/llm-eval-harness): Check judge agreement, score stability and regressions. [Reproduce the paired regression example](https://github.com/akash-decoder/llm-eval-harness#4-regression-between-versions) with synthetic fixtures and an offline grader.
+- [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator): One missing prediction can make naive accuracy look like 100%. [Reproduce the validation check](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review).
+- [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp): Local webhook and MCP delivery. Matching retries return the original run without duplicating records.
+- [ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp): Local prospecting and CSV workflows, with offline import and search.
+- [Kairu Roofing](https://github.com/akash-decoder/kairu-roofing-webiste-): Static responsive website demo. Its enquiry flow is not presented as a live customer service.
 
-An offline document editor for my `.navo` format, designed to organize documents with structured section annotations. Includes visual and source editing, Windows and browser editions, Markdown/Word/PDF export, and a JavaScript/TypeScript SDK.
+## Experience & learning
 
-[Downloads and releases](https://github.com/akash-decoder/navo-studio/releases) · [Format guide](https://github.com/akash-decoder/navo-studio/blob/main/docs/FORMAT.md)
-
-
-#### [llm-eval-harness](https://github.com/akash-decoder/llm-eval-harness)
-
-A Python package and CLI for checking how reliably LLM judges grade model outputs.
-
-| Evaluation question | What the project measures |
-| --- | --- |
-| Does the judge agree with reference labels? | Agreement, mean absolute error, bias, and quadratic-weighted kappa |
-| Are repeated scores consistent? | Score variation across repeated runs |
-| Do irrelevant name changes affect results? | Counterfactual name swaps against an unchanged-input noise floor |
-| Did a prompt change reduce quality? | Paired comparisons with bootstrap confidence intervals |
-
-**Inside:** validated schemas, strict JSON parsing, retries, provider adapters, Markdown reports, CLI commands, and an offline demo. **Verification:** 63 tests passed locally; Ruff checks, formatting, and strict mypy passed.
-
-The demo uses synthetic cases and a heuristic judge. Its results illustrate the checks; they do not establish the quality or fairness of a real model.
-
-#### [DataFlow](https://github.com/akash-decoder/dataflow)
-
-A local Python batch engine that processes CSVs in parallel and resumes from saved SQLite checkpoints. The recorded demo shows five chunks reused and byte-identical output across serial, parallel, and resumed runs.
-
-[Live benchmark and checkpoint replay](https://dataflow-portfolio-mu.vercel.app/)
-
-#### Other projects
-
-| Project | What it does |
-| --- | --- |
-| [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp) | Local workflow automation with webhooks, transformations, SQLite persistence, delivery tracking and MCP tools. |
-| [ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp) | Local business discovery, lead qualification, CSV import/export and outreach preparation through MCP. |
-| [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator) | Validates classification and regression inputs, preventing silent truncation and invalid scores. |
-| [Kairu Roofing Website](https://github.com/akash-decoder/kairu-roofing-webiste-) | Static business website using HTML, CSS and JavaScript. |
-
-### Experience & focus
-
-- **AI Training Expert, micro1 · September 2026–present:** evaluate AI-generated responses against project guidelines and document concise feedback.
-- **Review practice:** accuracy and relevance checks, instruction compliance, fact-checking, issue identification, and structured feedback.
-- **Current technical study:** Python debugging, NumPy/Pandas, input validation, classification and regression metrics, unit testing, and asynchronous/threaded processing.
-- **Exploring:** JAX/JIT and XLA fundamentals, including the difference between compilation time and execution time.
-
-### Learning roadmap
-
-| Planned project | Learning goal |
-| --- | --- |
-| Threaded DataFrame Processor | Queue workers, graceful shutdown, and safe feature normalization |
-| JAX Benchmarking Study | NumPy/JAX comparisons, JIT warm-up, and synchronized timing |
-
-These are planned learning projects. They will be linked here as implementations become available.
-
-### Education & certifications
-
-- **Lincoln University College:** Bachelor of Computer Science (Honours), Artificial Intelligence — in progress.
+- **AI Training Expert, micro1 · September 2026–present:** Evaluate AI responses for accuracy, consistency and instruction following, and document findings against project guidelines.
+- **Lincoln University College:** Bachelor of Computer Science (Honours), Artificial Intelligence, in progress.
 - **HP LIFE / HP Foundation:** Critical Thinking in the AI Era; Business Analysis Foundations; What Is Generative AI?; Introduction to Claude Cowork.
 - **Languages:** Bengali and English.
+- **Exploring next:** JAX benchmarking, including separating compile time from execution time.
 
-### Let's connect
-
-I'm interested in Python, AI evaluation, and code review opportunities where clear reasoning and reproducible checks matter.
-
-[LinkedIn →](https://www.linkedin.com/in/alalif-akash-ai-saas-founder/)
+[Connect on LinkedIn](https://www.linkedin.com/in/alalif-akash-ai-saas-founder/)
