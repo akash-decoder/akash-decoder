@@ -12,12 +12,14 @@ I build workflow tools and ML systems with **Python and TypeScript**, with a foc
 
 ## More projects
 
+- [Atlas UI](https://github.com/akash-decoder/atlas-ui): Six reusable React components, 12 Storybook stories, and two dashboards. Browser tests cover keyboard navigation, dialog focus, filtering, and narrow layouts.
+
 - [Navo Studio](https://github.com/akash-decoder/navo-studio): Offline document editor and SDK for `.navo` and Markdown. [Try the editor](https://github.com/akash-decoder/navo-studio/releases/tag/v0.6.0) or [inspect a file with linked sections](https://github.com/akash-decoder/navo-studio/blob/v0.6.0/metrics.navo).
 - [LLM Eval Harness](https://github.com/akash-decoder/llm-eval-harness): Check judge agreement, score stability and regressions. [Reproduce the paired regression example](https://github.com/akash-decoder/llm-eval-harness#4-regression-between-versions) with synthetic fixtures and an offline grader.
 - [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator): One missing prediction can make naive accuracy look like 100%. [Reproduce the validation check](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review).
 - [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp): Local webhook and MCP delivery. Matching retries return the original run without duplicating records.
 - [ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp): Local prospecting and CSV workflows, with offline import and search.
-- [Kairu Roofing](https://github.com/akash-decoder/kairu-roofing-webiste-): Static responsive website demo. Its enquiry flow is not presented as a live customer service.
+- [Kairu Roofing](https://github.com/akash-decoder/kairu-roofing-website): Static responsive website demo. Its enquiry flow is not presented as a live customer service.
 
 ## Experience & learning
 
