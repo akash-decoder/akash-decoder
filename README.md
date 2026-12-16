@@ -36,6 +36,12 @@ A Python package and CLI for checking how reliably LLM judges grade model output
 
 The demo uses synthetic cases and a heuristic judge. Its results illustrate the checks; they do not establish the quality or fairness of a real model.
 
+#### DataFlow
+
+A local Python batch engine that processes CSVs in parallel and resumes from saved SQLite checkpoints. The recorded demo shows five chunks reused and byte-identical output across serial, parallel, and resumed runs.
+
+[Live benchmark and checkpoint replay](https://dataflow-portfolio-mu.vercel.app/)
+
 #### Other projects
 
 | Project | What it does |
