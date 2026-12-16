@@ -6,13 +6,14 @@ I build workflow tools and ML systems with **Python and TypeScript**, with a foc
 
 | Project | What to try | Evidence |
 | --- | --- | --- |
-| [FlowForge](https://github.com/akash-decoder/flowforge) · [Live demo](https://flowforge-demo-theta.vercel.app/) | Run a branching workflow, inspect its trace, and compare draft and published versions. | A failed run discards staged records. The public demo runs in the browser. |
+| [FlowForge](https://github.com/akash-decoder/flowforge) · [Live demo](https://flowforge-demo-theta.vercel.app/) · [45-second walkthrough](https://github.com/akash-decoder/flowforge#45-second-walkthrough) | Run a branching workflow, inspect its trace, and compare draft and published versions. | A failed run discards staged records. The public demo runs in the browser. |
 | [ModelForge](https://github.com/akash-decoder/modelforge) · [Live demo](https://modelforge-blush.vercel.app/) | Replay one of the five misclassified digits. See how the model was selected before the holdout was evaluated. | Browser predictions matched scikit-learn on all 360 held-out samples, including the errors. |
 | [DataFlow](https://github.com/akash-decoder/dataflow) · [Live replay](https://dataflow-portfolio-mu.vercel.app/) | Pause and resume a recorded CSV batch. | In an 80,000-row synthetic run, five chunks were reused and the final bytes matched fresh serial and parallel runs. |
 
+**Frontend reviewers:** [Atlas UI source](https://github.com/akash-decoder/atlas-ui) · [Live Storybook](https://atlas-ui-storybook-eta.vercel.app/) · [Keyboard dialog demo](https://atlas-ui-storybook-eta.vercel.app/?path=/story/primitives-dialog--interactive)
+
 ## More projects
 
-- [Atlas UI](https://github.com/akash-decoder/atlas-ui): Six reusable React components, 12 Storybook stories, and two dashboards. Browser tests cover keyboard navigation, dialog focus, filtering, and narrow layouts.
 
 - [Navo Studio](https://github.com/akash-decoder/navo-studio): Offline document editor and SDK for `.navo` and Markdown. [Try the editor](https://github.com/akash-decoder/navo-studio/releases/tag/v0.6.0) or [inspect a file with linked sections](https://github.com/akash-decoder/navo-studio/blob/v0.6.0/metrics.navo).
 - [LLM Eval Harness](https://github.com/akash-decoder/llm-eval-harness): Check judge agreement, score stability and regressions. [Reproduce the paired regression example](https://github.com/akash-decoder/llm-eval-harness#4-regression-between-versions) with synthetic fixtures and an offline grader.
