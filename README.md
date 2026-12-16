@@ -36,7 +36,7 @@ A Python package and CLI for checking how reliably LLM judges grade model output
 
 The demo uses synthetic cases and a heuristic judge. Its results illustrate the checks; they do not establish the quality or fairness of a real model.
 
-#### DataFlow
+#### [DataFlow](https://github.com/akash-decoder/dataflow)
 
 A local Python batch engine that processes CSVs in parallel and resumes from saved SQLite checkpoints. The recorded demo shows five chunks reused and byte-identical output across serial, parallel, and resumed runs.
 
