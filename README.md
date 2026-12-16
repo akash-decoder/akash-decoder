@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/akash-decoder/llm-eval-harness">Explore my evaluation project</a> ·
+  <a href="https://github.com/akash-decoder/navo-studio">Navo Studio</a> ·
+  <a href="https://github.com/akash-decoder/llm-eval-harness">LLM Eval Harness</a> ·
   <a href="https://www.linkedin.com/in/alalif-akash-ai-saas-founder/">Connect on LinkedIn</a>
 </p>
 
@@ -12,6 +13,13 @@ I'm **Al Alif Akash**, an AI training and quality evaluation contributor based i
 I evaluate AI responses for accuracy, relevance, factual consistency, and instruction adherence, and turn findings into clear, guideline-based feedback. I'm developing my Python engineering skills with a focus on debugging, code review, and reliable evaluation workflows.
 
 ### Featured projects
+
+#### [Navo Studio](https://github.com/akash-decoder/navo-studio)
+
+An offline document editor for my `.navo` format, designed to organize documents with structured section annotations. Includes visual and source editing, Windows and browser editions, Markdown/Word/PDF export, and a JavaScript/TypeScript SDK.
+
+[Downloads and releases](https://github.com/akash-decoder/navo-studio/releases) · [Format guide](https://github.com/akash-decoder/navo-studio/blob/main/docs/FORMAT.md)
+
 
 #### [llm-eval-harness](https://github.com/akash-decoder/llm-eval-harness)
 
@@ -28,13 +36,14 @@ A Python package and CLI for checking how reliably LLM judges grade model output
 
 The demo uses synthetic cases and a heuristic judge. Its results illustrate the checks; they do not establish the quality or fairness of a real model.
 
-#### [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator)
+#### Other projects
 
-A Python demo of how a missing prediction can produce a false 100% accuracy score. The validator checks inputs before scoring, and the tests compare valid results with scikit-learn. [Reproduce the review](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review).
-
-#### [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp)
-
-A local Python and SQLite prototype for processing website enquiries. Its sample workflow shows filtering, record creation, and how matching retries can reuse the original run rather than create duplicate records.
+| Project | What it does |
+| --- | --- |
+| [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp) | A local Python and SQLite workflow automation project with webhooks, transformations, delivery tracking and MCP tools. Retries with the same event ID and payload return the original run, preventing duplicate records. |
+| [ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp) | Local business discovery, lead qualification, CSV import/export and outreach preparation through MCP. |
+| [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator) | Validates classification and regression inputs, preventing misleading accuracy scores caused by missing predictions. Includes regression tests and comparisons against scikit-learn. [Reproduce the review](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review). |
+| [Kairu Roofing Website](https://github.com/akash-decoder/kairu-roofing-webiste-) | Static business website using HTML, CSS and JavaScript. |
 
 ### Experience & focus
 
@@ -50,7 +59,7 @@ A local Python and SQLite prototype for processing website enquiries. Its sample
 | Threaded DataFrame Processor | Queue workers, graceful shutdown, and safe feature normalization |
 | JAX Benchmarking Study | NumPy/JAX comparisons, JIT warm-up, and synchronized timing |
 
-These two projects are still planned.
+These are planned learning projects. They will be linked here as implementations become available.
 
 ### Education & certifications
 
@@ -60,6 +69,6 @@ These two projects are still planned.
 
 ### Let's connect
 
-I share practical examples of Python, AI evaluation, and reliable workflows. If you’re working on one of these problems, I’d be glad to compare notes.
+I build practical projects in Python, AI evaluation, and workflow automation. If you're working on similar problems, I'd be happy to exchange ideas or collaborate.
 
 [LinkedIn →](https://www.linkedin.com/in/alalif-akash-ai-saas-founder/)
