@@ -1,27 +1,38 @@
 # Al Alif Akash
 
-I build workflow tools and ML systems with **Python and TypeScript**, with a focus on testing, reproducibility, and reliability. I’m based in Malaysia and work in AI training and quality evaluation.
+I build **Python and TypeScript tools for AI evaluation, data quality, and workflow reliability**. I work in AI training and quality evaluation and study artificial intelligence in Malaysia.
 
-## Start here
+## Start here: three projects, three checks
 
-| Project | What to try | Evidence |
-| --- | --- | --- |
-| [FlowForge](https://github.com/akash-decoder/flowforge) · [Live demo](https://flowforge-demo-theta.vercel.app/) · [45-second walkthrough](https://github.com/akash-decoder/flowforge#45-second-walkthrough) | Run a branching workflow, inspect its trace, and compare draft and published versions. | A failed run discards staged records. The public demo runs in the browser. |
-| [ModelForge](https://github.com/akash-decoder/modelforge) · [Live demo](https://modelforge-blush.vercel.app/) | Replay one of the five misclassified digits. See how the model was selected before the holdout was evaluated. | Browser predictions matched scikit-learn on all 360 held-out samples, including the errors. |
-| [RecordMatch](https://github.com/akash-decoder/recordmatch) · [Live demo](https://recordmatch-demo.vercel.app/) · [45-second walkthrough](https://raw.githubusercontent.com/akash-decoder/recordmatch/main/docs/walkthrough.mp4) | Import a CSV in your browser. Inspect why two different people score 99.975% in the household example, then undo a merge or export the cleaned file. | On synthetic FEBRL 3, Python and JavaScript returned identical suggestions and scores. The model found 6,121 of 6,538 duplicate pairs with 47 false alerts. [Reproduce the benchmark](https://github.com/akash-decoder/recordmatch#reproduce-and-test). |
-| [DataFlow](https://github.com/akash-decoder/dataflow) · [Live replay](https://dataflow-portfolio-mu.vercel.app/) | Pause and resume a recorded CSV batch. | In an 80,000-row synthetic run, five chunks were reused and the final bytes matched fresh serial and parallel runs. |
+### [RecordMatch](https://github.com/akash-decoder/recordmatch) · Machine learning
 
-**Frontend reviewers:** [Atlas UI source](https://github.com/akash-decoder/atlas-ui) · [Live Storybook](https://atlas-ui-storybook-eta.vercel.app/) · [Keyboard dialog demo](https://atlas-ui-storybook-eta.vercel.app/?path=/story/primitives-dialog--interactive)
+[Try the household example](https://recordmatch-demo.vercel.app/) · [Watch the 45-second walkthrough](https://raw.githubusercontent.com/akash-decoder/recordmatch/main/docs/walkthrough.mp4) · [Benchmark and limits](https://github.com/akash-decoder/recordmatch/tree/main/research)
+
+Keep two people at the same address separate despite a high match score. Then confirm a genuine duplicate and undo the merge. On a separate synthetic benchmark, the model found **6,121 of 6,538 true pairs** with **47 false alerts**. The app asks for human confirmation rather than treating a model score as permission to merge.
+
+### [LLM Eval Harness](https://github.com/akash-decoder/llm-eval-harness) · AI evaluation
+
+[Reproduce the paired regression](https://github.com/akash-decoder/llm-eval-harness#4-regression-between-versions) · [Passing checks](https://github.com/akash-decoder/llm-eval-harness/actions/runs/49727005666)
+
+Compare two sets of outputs on the same 40 synthetic cases. Evidence grounding worsens in **27 of 40 cases** even though requirement coverage hardly moves. This is an offline reproduction with a rule-based grader, not a live model benchmark.
+
+### [FlowForge](https://github.com/akash-decoder/flowforge) · Full-stack engineering
+
+[Open the browser demo](https://flowforge-demo-theta.vercel.app/) · [Try the rollback walkthrough](https://github.com/akash-decoder/flowforge#45-second-walkthrough)
+
+Run a sample workflow successfully, then remove the required name. The failed run keeps the trace and commits **zero staged records**. The public version runs in the browser with no sign-in.
 
 ## More projects
 
-
-- [Navo Studio](https://github.com/akash-decoder/navo-studio): Offline document editor and SDK for `.navo` and Markdown. [Try the editor](https://github.com/akash-decoder/navo-studio/releases/tag/v0.6.0) or [inspect a file with linked sections](https://github.com/akash-decoder/navo-studio/blob/v0.6.0/metrics.navo).
-- [LLM Eval Harness](https://github.com/akash-decoder/llm-eval-harness): Check judge agreement, score stability and regressions. [Reproduce the paired regression example](https://github.com/akash-decoder/llm-eval-harness#4-regression-between-versions) with synthetic fixtures and an offline grader.
-- [Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator): One missing prediction can make naive accuracy look like 100%. [Reproduce the validation check](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review).
-- [Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp): Local webhook and MCP delivery. Matching retries return the original run without duplicating records.
-- [ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp): Local prospecting and CSV workflows, with offline import and search.
-- [Kairu Roofing](https://github.com/akash-decoder/kairu-roofing-website): Static responsive website demo. Its enquiry flow is not presented as a live customer service.
+- **[ModelForge](https://github.com/akash-decoder/modelforge) · ML reproducibility.** The classifier got 355 of 360 holdout examples right. The [browser demo](https://modelforge-blush.vercel.app/) reproduced all 360 predictions, including the five errors.
+- **[DataFlow](https://github.com/akash-decoder/dataflow) · Data engineering.** In an 80,000-row synthetic run, recovery reused five saved chunks and produced the same bytes as a fresh run. [Open the recorded replay](https://dataflow-portfolio-mu.vercel.app/).
+- **[Atlas UI](https://github.com/akash-decoder/atlas-ui) · Frontend.** [Try the dialog](https://atlas-ui-storybook-eta.vercel.app/?path=/story/primitives-dialog--interactive) with Enter and Escape, and watch focus return to the trigger.
+- **[Navo Studio](https://github.com/akash-decoder/navo-studio) · Document tooling.** An offline editor and SDK for `.navo` and Markdown. [Inspect a document with linked sections](https://github.com/akash-decoder/navo-studio/blob/v0.6.0/metrics.navo) or [try the browser editor](https://github.com/akash-decoder/navo-studio/releases/tag/v0.6.0).
+- **[BizPilot](https://github.com/akash-decoder/bizpilot) · Store dashboard.** [Hosted app](https://bizpilot-indol-five.vercel.app/login) (sign-in required). The newer inventory and stability work is in [draft PR #2](https://github.com/akash-decoder/bizpilot/pull/2), not production.
+- **[Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator) · Data validation.** [Reproduce](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review) how a missing prediction can make naive accuracy look like 100%.
+- **[Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp) · Backend reliability.** Repeated webhook events return the original run without duplicating saved records or queued deliveries in the local demo.
+- **[ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp) · CSV workflows.** Try the local import and search without a live map query.
+- **[Kairu Roofing](https://github.com/akash-decoder/kairu-roofing-website) · Web design.** A responsive portfolio demo, not a live enquiry service.
 
 ## Experience & learning
 
