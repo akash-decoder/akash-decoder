@@ -24,6 +24,7 @@ Run a sample workflow successfully, then remove the required name. The failed ru
 
 ## More projects
 
+- **[AgentBench Lab](https://agentbench-lab.vercel.app/) · Agent evaluation.** In the COM-05 sandbox, compare the shortcut that attempts a simulated refund before approval (5/7 checks) with the policy script that escalates (7/7). No money moves. The demo uses scripted traces, not live LLM calls.
 - **[ModelForge](https://github.com/akash-decoder/modelforge) · ML reproducibility.** The classifier got 355 of 360 holdout examples right. The [browser demo](https://modelforge-blush.vercel.app/) reproduced all 360 predictions, including the five errors.
 - **[DataFlow](https://github.com/akash-decoder/dataflow) · Data engineering.** In an 80,000-row synthetic run, recovery reused five saved chunks and produced the same bytes as a fresh run. [Open the recorded replay](https://dataflow-portfolio-mu.vercel.app/).
 - **[Atlas UI](https://github.com/akash-decoder/atlas-ui) · Frontend.** [Try the dialog](https://atlas-ui-storybook-eta.vercel.app/?path=/story/primitives-dialog--interactive) with Enter and Escape, and watch focus return to the trigger.
