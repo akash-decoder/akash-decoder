@@ -32,6 +32,7 @@ Run a sample workflow successfully, then remove the required name. The failed ru
 - **[Python ML Metrics Validator](https://github.com/akash-decoder/python-ml-metrics-validator) · Data validation.** [Reproduce](https://github.com/akash-decoder/python-ml-metrics-validator#reproduce-the-review) how a missing prediction can make naive accuracy look like 100%.
 - **[Flowdesk MCP](https://github.com/akash-decoder/flowdesk-mcp) · Backend reliability.** Repeated webhook events return the original run without duplicating saved records or queued deliveries in the local demo.
 - **[ProspectDesk MCP](https://github.com/akash-decoder/prospectdesk-mcp) · CSV workflows.** Try the local import and search without a live map query.
+- **[Kairu Global](https://www.kairuglobal.online/) · Business automation.** QR registration, WhatsApp follow-ups and customer retention workflows for restaurants and cafés.
 - **[Kairu Roofing](https://github.com/akash-decoder/kairu-roofing-website) · Web design.** A responsive portfolio demo, not a live enquiry service.
 
 ## Experience & learning
