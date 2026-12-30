@@ -1,0 +1,106 @@
+{
+  "axioms": {
+    "Verified.Loss.excess": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Loss.loss_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Loss.loss_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Loss.mean_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Loss.minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Loss.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Loss.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Scoring.accepted_iff": [
+      "propext"
+    ],
+    "Verified.Scoring.full_hits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Scoring.hits_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Scoring.hits_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Scoring.hits_self": [
+      "propext"
+    ],
+    "Verified.Scoring.hits_symmetric": [
+      "propext"
+    ],
+    "Verified.Scoring.merge_batches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Scoring.perfect_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Scoring.rejected_iff": [
+      "propext"
+    ],
+    "Verified.Scoring.score_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Verified.Sequences.cubes": [
+      "propext"
+    ],
+    "Verified.Sequences.geometric": [
+      "propext"
+    ],
+    "Verified.Sequences.squares": [
+      "propext"
+    ],
+    "Verified.Sequences.squares_divisible": [
+      "propext"
+    ],
+    "Verified.Sequences.three_consecutive": [
+      "propext"
+    ],
+    "Verified.Sequences.total_add": [
+      "propext"
+    ],
+    "Verified.Sequences.triangular": [
+      "propext"
+    ],
+    "Verified.Sequences.two_consecutive": [
+      "propext"
+    ]
+  },
+  "cases": 961,
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "theorems": 25
+}
